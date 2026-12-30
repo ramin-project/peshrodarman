@@ -31,11 +31,11 @@
 }
 
 :root {
-  --brand: #2b93d4;
-  --brand-dark: #176ea8;
-  --accent: #267341;
-  --surface: #f4f7fb;
-  --ink: #243040;
+  --brand: #0f766e;
+  --brand-dark: #0f2744;
+  --accent: #0f766e;
+  --surface: #f6f7f9;
+  --ink: #0f2744;
 }
 
 html,
@@ -82,7 +82,7 @@ body {
   padding: 0.4rem 0.7rem;
   border-radius: 9999px;
   background: rgba(255, 255, 255, 0.9);
-  box-shadow: 0 1px 4px rgba(23, 110, 168, 0.16);
+  box-shadow: 0 1px 4px rgba(15, 39, 68, 0.12);
 }
 
 .hero-dot {
@@ -91,13 +91,13 @@ body {
   border: 0;
   padding: 0;
   border-radius: 9999px;
-  background: rgba(23, 110, 168, 0.35);
+  background: rgba(15, 39, 68, 0.28);
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .hero-dot.is-active {
-  background: #267341;
+  background: #0f766e;
   transform: scale(1.15);
 }
 
@@ -105,7 +105,7 @@ body {
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
   border-radius: 1.5rem;
-  box-shadow: 0 8px 24px rgba(23, 110, 168, 0.12);
+  box-shadow: 0 8px 24px rgba(15, 39, 68, 0.1);
 }
 
 .page-banner {
@@ -127,7 +127,7 @@ body {
   display: block;
   min-height: 340px;
   overflow: hidden;
-  color: #176ea8;
+  color: #0f2744;
 }
 
 .section-card img {
@@ -148,42 +148,42 @@ body {
   inset-inline: 0;
   bottom: 0;
   padding: 1.25rem 1.35rem 1.4rem;
-  background: rgba(217, 238, 251, 0.94);
+  background: rgba(246, 247, 249, 0.94);
 }
 
 /* Fallbacks so fetched header/footer and JS-rendered cards keep the palette
    even if Tailwind CDN has not generated a custom utility yet. */
-.bg-cream-50 { background-color: #f4f7fb; }
-.bg-cream-100 { background-color: #e8eef5; }
-.bg-brand-50 { background-color: #f2f9fe; }
-.bg-brand-100 { background-color: #d9eefb; }
-.bg-brand-600 { background-color: #2b93d4; }
-.bg-brand-700 { background-color: #1a78b5; }
-.bg-brand-800 { background-color: #176ea8; }
-.bg-brand-900 { background-color: #145f91; }
-.bg-accent-50 { background-color: #f3fbf6; }
-.bg-accent-600 { background-color: #2b8349; }
-.bg-accent-700 { background-color: #267341; }
-.bg-accent-800 { background-color: #1f6336; }
-.text-brand-600 { color: #2b93d4; }
-.text-brand-700 { color: #1a78b5; }
-.text-brand-800 { color: #176ea8; }
-.text-brand-900 { color: #145f91; }
-.text-accent-500 { color: #4caf70; }
-.text-accent-600 { color: #2b8349; }
-.text-accent-700 { color: #267341; }
-.text-ink { color: #243040; }
-.text-ink-muted { color: #5e6874; }
-.border-cream-200 { border-color: #d5dee8; }
-.border-brand-200 { border-color: #b3dcf6; }
-.border-brand-300 { border-color: #7fc4ee; }
-.border-brand-600 { border-color: #2b93d4; }
-.border-accent-600 { border-color: #2b8349; }
-.hover\:bg-brand-50:hover { background-color: #f2f9fe; }
-.hover\:bg-brand-700:hover { background-color: #1a78b5; }
-.hover\:bg-brand-800:hover { background-color: #176ea8; }
-.hover\:bg-accent-800:hover { background-color: #1f6336; }
-.hover\:bg-cream-100:hover { background-color: #e8eef5; }
-.hover\:text-brand-700:hover { color: #1a78b5; }
-.hover\:border-brand-300:hover { border-color: #7fc4ee; }
-.hover\:border-cream-200:hover { border-color: #d5dee8; }
+.bg-cream-50 { background-color: #f6f7f9; }
+.bg-cream-100 { background-color: #eef1f4; }
+.bg-brand-50 { background-color: #f0fdfa; }
+.bg-brand-100 { background-color: #eef1f4; }
+.bg-brand-600 { background-color: #0f766e; }
+.bg-brand-700 { background-color: #0f766e; }
+.bg-brand-800 { background-color: #0f2744; }
+.bg-brand-900 { background-color: #0b1d33; }
+.bg-accent-50 { background-color: #f0fdfa; }
+.bg-accent-600 { background-color: #0f766e; }
+.bg-accent-700 { background-color: #0f766e; }
+.bg-accent-800 { background-color: #115e59; }
+.text-brand-600 { color: #0f766e; }
+.text-brand-700 { color: #0f766e; }
+.text-brand-800 { color: #0f2744; }
+.text-brand-900 { color: #0b1d33; }
+.text-accent-500 { color: #14b8a6; }
+.text-accent-600 { color: #0f766e; }
+.text-accent-700 { color: #0f766e; }
+.text-ink { color: #0f2744; }
+.text-ink-muted { color: #5b6775; }
+.border-cream-200 { border-color: #e2e6eb; }
+.border-brand-200 { border-color: #d9dee6; }
+.border-brand-300 { border-color: #b7c0cc; }
+.border-brand-600 { border-color: #0f766e; }
+.border-accent-600 { border-color: #0f766e; }
+.hover\:bg-brand-50:hover { background-color: #f0fdfa; }
+.hover\:bg-brand-700:hover { background-color: #0f766e; }
+.hover\:bg-brand-800:hover { background-color: #0f2744; }
+.hover\:bg-accent-800:hover { background-color: #115e59; }
+.hover\:bg-cream-100:hover { background-color: #eef1f4; }
+.hover\:text-brand-700:hover { color: #0f766e; }
+.hover\:border-brand-300:hover { border-color: #b7c0cc; }
+.hover\:border-cream-200:hover { border-color: #e2e6eb; }
