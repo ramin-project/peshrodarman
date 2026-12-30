@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon.png">
+    
+    <title>صفحه پیدا نشد | پیشرو درمان</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Content -->
+    <main class="flex-grow flex items-center justify-center px-4">
+      <div class="max-w-xl w-full text-center bg-white rounded-2xl shadow-sm p-10">
+
+        <div class="text-6xl font-bold text-teal-700 mb-4">
+          404
+        </div>
+
+        <h1 class="text-xl font-bold text-teal-800 mb-3">
+          صفحه مورد نظر پیدا نشد
+        </h1>
+
+        <p class="text-gray-600 text-sm leading-relaxed mb-8">
+          متأسفانه صفحه‌ای که به دنبال آن هستید وجود ندارد
+          یا ممکن است آدرس آن تغییر کرده باشد.
+        </p>
+
+        <a
+          href="/"
+          class="inline-flex items-center gap-2 bg-teal-700 text-white px-6 py-3 rounded-xl hover:bg-teal-800 transition"
+        >
+          <i class="fa-solid fa-house"></i>
+          بازگشت به صفحه اصلی
+        </a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- Scripts -->
+    <script src="/assets/js/main.js"></script>
+    <script>
+      fetch("/components/header.html")
+        .then((r) => r.text())
+        .then((html) => {
+          document.getElementById("header").innerHTML = html;
+          initHeader();
+        });
+
+      fetch("/components/footer.html")
+        .then((r) => r.text())
+        .then((html) => {
+          document.getElementById("footer").innerHTML = html;
+        });
+    </script>
+  </body>
+</html>

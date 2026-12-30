@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/images/favicon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/assets/images/favicon.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/images/favicon.png"
+    />
+    <title>تماس با ما</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <div id="header"></div>
+
+    <section class="max-w-5xl mx-auto px-6 py-16 space-y-12">
+      <!-- Page Title -->
+      <div class="space-y-2">
+        <h1 class="text-2xl font-bold text-teal-700">تماس با ما</h1>
+        <p class="text-sm text-gray-600">
+          برای دریافت مشاوره، همکاری یا طرح سؤالات خود، از راه‌های زیر با ما در
+          ارتباط باشید.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <!-- Contact Cards -->
+        <div class="space-y-6">
+          <!-- Address -->
+          <div class="flex gap-4 p-2">
+            <div class="text-teal-600 text-xl">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold mb-1">آدرس</h3>
+              <p class="text-sm text-gray-700 leading-relaxed">
+                تهران، شهریار، میدان نماز، بلوار پلیس، روبروی پمپ بنزین ۱۱۰،
+                پلاک ۱۳ (مجتمع دامپزشکی مزرعه حیات سبز - طبقه همکف)<br />
+                شرکت پیشرودرمان
+              </p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="flex gap-4 p-2">
+            <div class="text-teal-600 text-xl">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold mb-1">شماره تماس</h3>
+              <p class="text-sm text-gray-700">
+                ۰۲۱-۶۵۲۷۰۰۸۵<br />
+                ۰۲۱-۶۵۲۶۴۴۵۰
+              </p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex gap-4 p-2">
+            <div class="text-teal-600 text-xl">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold mb-1">ایمیل</h3>
+              <p class="text-sm text-gray-700">
+                info@pishrodarman.ir<br />
+                support@pishrodarman.ir
+              </p>
+            </div>
+          </div>
+
+          <!-- Working Hours -->
+          <div class="flex gap-4 p-2">
+            <div class="text-teal-600 text-xl">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold mb-1">ساعات پاسخ‌گویی</h3>
+              <p class="text-sm text-gray-700">
+                شنبه تا چهارشنبه: ۹ تا ۱۷<br />
+                پنجشنبه: ۹ تا ۱۳
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="rounded-xl overflow-hidden min-h-[340px] bg-amber-50">
+          <iframe
+            class="w-full h-full"
+            src="https://maps.google.com/maps?q=35.6521594,51.0770813&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="/assets/js/main.js"></script>
+    <script>
+      fetch("/components/header.html")
+        .then((res) => res.text())
+        .then((html) => {
+          document.getElementById("header").innerHTML = html;
+          initHeader(); // 🔴 حتماً
+        });
+      fetch("/components/footer.html")
+        .then((r) => r.text())
+        .then((t) => (footer.innerHTML = t));
+    </script>
+  </body>
+</html>

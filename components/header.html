@@ -1,0 +1,64 @@
+<header class="bg-white border-b">
+  <div class="max-w-7xl px-6 mx-auto">
+    <nav class="flex items-center justify-between h-20 rtl">
+
+      <!-- Logo -->
+      <div class="flex items-center">
+        <img src="/assets/images/logo.png" alt="پیشرو درمان" class="h-16" />
+      </div>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center text-sm font-medium text-gray-700">
+        <li>
+          <a href="/" data-nav class="px-4 py-2">
+            خانه
+          </a>
+        </li>
+        <li>
+          <a href="/products" data-nav class="px-4 py-2">
+            محصولات
+          </a>
+        </li>
+        <li>
+          <a href="/about.html" data-nav class="px-4 py-2">
+            درباره ما
+          </a>
+        </li>
+        <li>
+          <a href="/pages/komipharm.html" data-nav class="px-4 py-2">
+            Komipharm
+          </a>
+        </li>
+        <li>
+          <a href="/contact.html" data-nav class="px-4 py-2">
+            تماس با ما
+          </a>
+        </li>
+      </ul>
+
+      <!-- Burger Button (Mobile) -->
+      <button
+        id="burger"
+        class="md:hidden flex items-center text-gray-700 focus:outline-none"
+        aria-label="Menu"
+      >
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden hidden border-t bg-white">
+    <ul class="flex flex-col text-sm font-medium text-gray-700">
+      <li><a href="/" data-nav class="block px-6 py-3">خانه</a></li>
+      <li><a href="/products" data-nav class="block px-6 py-3">محصولات</a></li>
+      <li><a href="/about.html" data-nav class="block px-6 py-3">درباره ما</a></li>
+      <li><a href="/pages/komipharm.html" data-nav class="block px-6 py-3">Komipharm</a></li>
+      <li><a href="/contact.html" data-nav class="block px-6 py-3">تماس با ما</a></li>
+    </ul>
+  </div>
+</header>
