@@ -1,14 +1,11 @@
-<!-- pages/komipharm.html -->
 <!doctype html>
 <html lang="fa" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon.png">
-    
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon.png" />
     <title>معرفی Komipharm</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="/assets/js/theme.js"></script>
@@ -20,144 +17,64 @@
   </head>
 
   <body class="bg-cream-50 text-ink">
-    <!-- Header -->
     <div id="header"></div>
 
-    <section class="relative w-full overflow-hidden">
-      <!-- Background Image -->
-      <img
-        src="../assets/images/banners/komipharm.jpg"
-        alt="Komipharm Banner"
-        class="w-full h-[620px] object-cover"
-      />
-
-      <!-- Overlay -->
-      <div
-        class="absolute inset-0 bg-gradient-to-r from-white/10 via-white/50 to-transparent"
-      ></div>
-
-      <!-- Content -->
-      <div class="absolute inset-0 flex items-center">
-        <div class="container mx-auto px-6">
-          <div class="max-w-xl text-right">
-            <h1 class="text-4xl md:text-5xl font-bold text-brand-800 mb-4">
-              Komipharm
-            </h1>
-
-            <p class="text-xl text-ink mb-3">
-              تولیدکننده جهانی واکسن‌ها و محصولات بیولوژیک دامپزشکی
-            </p>
-
-            <p class="text-ink-muted mb-8 leading-relaxed">
-              بیش از ۵۵ سال تجربه در تحقیق، تولید و ارائه راهکارهای نوآورانه
-              برای ارتقای سلامت دام و طیور در سطح جهانی
-            </p>
-
-            <!-- Stats -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-20 mt-10 max-w-3xl">
-              <!-- Export -->
-              <div
-                class="bg-white/80 backdrop-blur rounded-2xl p-3 shadow text-center"
-              >
-                <div class="flex justify-center mb-1">
-                  <div
-                    class="w-12 h-12 flex items-center justify-center rounded-full bg-brand-50"
-                  >
-                    <i
-                      class="fa-solid fa-earth-asia text-brand-700 text-3xl"
-                    ></i>
-                  </div>
-                </div>
-                <p class="text-xs text-ink-muted">صادرات به بیش از</p>
-                <p class="text-2xl font-bold text-brand-700">60</p>
-                <p class="text-xs text-ink-muted">کشور</p>
-              </div>
-
-              <!-- Experience -->
-              <div
-                class="bg-white/80 backdrop-blur rounded-2xl p-3 shadow text-center"
-              >
-                <div class="flex justify-center mb-1">
-                  <div
-                    class="w-12 h-12 flex items-center justify-center rounded-full bg-brand-50"
-                  >
-                    <i class="fa-solid fa-award text-brand-700 text-3xl"></i>
-                  </div>
-                </div>
-                <p class="text-xs text-ink-muted">بیش از</p>
-                <p class="text-2xl font-bold text-brand-700">55</p>
-                <p class="text-xs text-ink-muted">سال تجربه</p>
-              </div>
-
-              <!-- Established -->
-              <div
-                class="bg-white/80 backdrop-blur rounded-2xl p-3 shadow text-center"
-              >
-                <div class="flex justify-center mb-1">
-                  <div
-                    class="w-12 h-12 flex items-center justify-center rounded-full bg-brand-50"
-                  >
-                    <i
-                      class="fa-solid fa-flask-vial text-brand-700 text-3xl"
-                    ></i>
-                  </div>
-                </div>
-                <p class="text-xs text-ink-muted">تأسیس در سال</p>
-                <p class="text-2xl font-bold text-brand-700">1971</p>
-                <p class="text-xs text-ink-muted">میلادی</p>
-              </div>
-            </div>
-          </div>
+    <section class="page-banner h-[320px] md:h-[420px]">
+      <img src="/assets/images/banners/page-komipharm.jpg" alt="Komipharm" />
+      <div class="relative z-10 h-full max-w-7xl mx-auto px-6 flex items-center justify-start">
+        <div class="hero-panel p-6 md:p-8 max-w-xl">
+          <p class="text-accent-700 font-semibold mb-2">شریک بین‌المللی</p>
+          <h1 class="text-3xl md:text-5xl font-bold text-brand-800 mb-3">Komipharm</h1>
+          <p class="text-ink leading-relaxed">
+            تولیدکننده جهانی واکسن‌ها و محصولات بیولوژیک دامپزشکی
+          </p>
         </div>
-      </div>
-
-      <!-- Bottom Wave -->
-      <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
-        <svg
-          class="relative block w-[calc(100%+1.3px)] h-[90px]"
-          viewBox="0 0 1200 120"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M321.39,56.44C174.13,73.5,0,45.4,0,45.4V120H1200V0s-150,40-350,60-350-20-528.61-3.56Z"
-            fill="#f8f5ef"
-          ></path>
-        </svg>
       </div>
     </section>
 
-    <!-- Hero Banner -->
-    <section class="relative bg-white overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 py-24 items-center">
-          <!-- Text -->
-          <div class="space-y-6">
-            <h1 class="text-4xl font-bold text-brand-700 leading-tight">
-              Komipharm International Co., Ltd.
-            </h1>
+    <section class="max-w-7xl mx-auto px-6 -mt-10 relative z-10">
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+          <p class="text-xs text-ink-muted">صادرات به بیش از</p>
+          <p class="text-3xl font-bold text-brand-700">60</p>
+          <p class="text-xs text-ink-muted">کشور</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+          <p class="text-xs text-ink-muted">بیش از</p>
+          <p class="text-3xl font-bold text-brand-700">55</p>
+          <p class="text-xs text-ink-muted">سال تجربه</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm text-center">
+          <p class="text-xs text-ink-muted">تأسیس در سال</p>
+          <p class="text-3xl font-bold text-brand-700">1971</p>
+          <p class="text-xs text-ink-muted">میلادی</p>
+        </div>
+      </div>
+    </section>
 
+    <section class="bg-white mt-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 py-16 items-center">
+          <div class="space-y-6">
+            <h2 class="text-3xl font-bold text-brand-700 leading-tight">
+              Komipharm International Co., Ltd.
+            </h2>
             <p class="text-lg text-ink leading-relaxed max-w-xl">
               تولیدکننده بین‌المللی واکسن‌ها و محصولات بیولوژیک دامپزشکی با
               تمرکز بر کیفیت، ایمنی و توسعه پایدار در صنعت سلامت دام و طیور
             </p>
-
             <a
               href="#overview"
               class="inline-flex items-center gap-2 bg-accent-700 text-white px-6 py-3 rounded-xl text-sm font-medium hover:bg-accent-800 transition"
             >
               آشنایی بیشتر
-
               <i class="fa-solid fa-arrow-left-long text-sm"></i>
             </a>
           </div>
-
-          <!-- Image -->
-          <div
-            class="relative w-full rounded-2xl overflow-hidden shadow-sm"
-          >
+          <div class="relative w-full rounded-2xl overflow-hidden shadow-sm">
             <img
-              src="../assets/images/posts/komipharm-company.jpg"
-              alt="Veterinary laboratory"
+              src="/assets/images/posts/komipharm-company.jpg"
+              alt="آزمایشگاه دامپزشکی"
               class="w-full h-full object-cover"
             />
           </div>
@@ -165,9 +82,7 @@
       </div>
     </section>
 
-    <!-- Main Content -->
     <section id="overview" class="max-w-5xl mx-auto px-6 py-16 space-y-16">
-      <!-- Company Overview -->
       <div class="space-y-6">
         <div class="flex items-center gap-3">
           <div class="p-2 bg-brand-50 rounded-lg">
@@ -175,7 +90,6 @@
           </div>
           <h2 class="text-2xl font-bold text-brand-700">درباره Komipharm</h2>
         </div>
-
         <p class="text-sm text-ink leading-relaxed">
           شرکت <strong>Komipharm International Co., Ltd.</strong> یکی از
           تولیدکنندگان پیشرو در حوزه واکسن‌ها و محصولات بیولوژیک دامپزشکی است که
@@ -183,7 +97,6 @@
           شرکت با بیش از پنج دهه تجربه تخصصی، توانسته جایگاه قابل توجهی در بازار
           جهانی سلامت دام و طیور به‌دست آورد.
         </p>
-
         <p class="text-sm text-ink leading-relaxed">
           Komipharm با تکیه بر زیرساخت‌های پیشرفته تولید، تیم‌های علمی متخصص و
           سرمایه‌گذاری مستمر در تحقیق و توسعه، مجموعه‌ای متنوع از واکسن‌ها،
@@ -194,7 +107,6 @@
         </p>
       </div>
 
-      <!-- Mission & Vision -->
       <div class="space-y-6">
         <div class="flex items-center gap-3">
           <div class="p-2 bg-brand-50 rounded-lg">
@@ -202,7 +114,6 @@
           </div>
           <h2 class="text-2xl font-bold text-brand-700">ماموریت و چشم‌انداز</h2>
         </div>
-
         <p class="text-sm text-ink leading-relaxed">
           ماموریت Komipharm توسعه و ارائه راهکارهای علمی، ایمن و اثربخش برای
           پیشگیری، کنترل و درمان بیماری‌های دام و طیور است. این شرکت با تمرکز
@@ -210,7 +121,6 @@
           به‌کارگیری فناوری‌های نوین و ارتقای کیفیت محصولات خود گام برمی‌دارد تا
           نیازهای روز صنعت دامپزشکی را به‌طور دقیق پاسخ دهد.
         </p>
-
         <p class="text-sm text-ink leading-relaxed">
           چشم‌انداز Komipharm تبدیل‌شدن به یکی از برندهای معتبر و قابل اعتماد
           جهانی در حوزه واکسن‌ها و محصولات بیولوژیک دامپزشکی است؛ برندی که با
@@ -220,7 +130,6 @@
         </p>
       </div>
 
-      <!-- Core Strengths -->
       <div class="space-y-6">
         <div class="flex items-center gap-3">
           <div class="p-2 bg-brand-50 rounded-lg">
@@ -228,44 +137,26 @@
           </div>
           <h2 class="text-2xl font-bold text-brand-700">مزیت‌های کلیدی</h2>
         </div>
-
-        <div
-          class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-ink"
-        >
-          <!-- Experience -->
-          <div
-            class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition"
-          >
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-ink">
+          <div class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition">
             <div class="p-2 bg-brand-50 rounded-lg text-brand-600">
               <i class="fa-solid fa-flask-vial text-lg"></i>
             </div>
             <p>تجربه چند دهه‌ای در تولید داروها و واکسن‌های دامپزشکی</p>
           </div>
-
-          <!-- Quality Standards -->
-          <div
-            class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition"
-          >
+          <div class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition">
             <div class="p-2 bg-brand-50 rounded-lg text-brand-600">
               <i class="fa-solid fa-shield-halved text-lg"></i>
             </div>
             <p>رعایت دقیق استانداردهای بین‌المللی کیفیت و ایمنی</p>
           </div>
-
-          <!-- R&D -->
-          <div
-            class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition"
-          >
+          <div class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition">
             <div class="p-2 bg-brand-50 rounded-lg text-brand-600">
               <i class="fa-solid fa-microscope text-lg"></i>
             </div>
             <p>تمرکز ویژه بر تحقیق، نوآوری و توسعه پایدار</p>
           </div>
-
-          <!-- Support -->
-          <div
-            class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition"
-          >
+          <div class="flex items-center gap-3 bg-white border rounded-xl p-4 hover:border-brand-300 transition">
             <div class="p-2 bg-brand-50 rounded-lg text-brand-600">
               <i class="fa-solid fa-user-doctor text-lg"></i>
             </div>
@@ -274,10 +165,9 @@
         </div>
       </div>
 
-      <!-- products button -->
       <div class="text-center pt-8">
         <a
-          href="/products/index.html"
+          href="/products"
           class="inline-flex items-center gap-2 bg-accent-700 text-white px-7 py-3 rounded-xl text-sm font-medium hover:bg-accent-800 transition"
         >
           مشاهده محصولات Komipharm
@@ -286,20 +176,8 @@
       </div>
     </section>
 
-    <!-- Footer -->
     <div id="footer"></div>
-
     <script src="/assets/js/main.js"></script>
-    <script>
-      fetch("/components/header.html")
-        .then((res) => res.text())
-        .then((html) => {
-          document.getElementById("header").innerHTML = html;
-          initHeader(); // 🔴 حتماً
-        });
-      fetch("/components/footer.html")
-        .then((r) => r.text())
-        .then((t) => (footer.innerHTML = t));
-    </script>
+    <script>loadLayout();</script>
   </body>
 </html>

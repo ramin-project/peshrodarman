@@ -34,8 +34,7 @@
   --brand: #1e5a96;
   --brand-dark: #143e68;
   --accent: #21633e;
-  --cream: #f8f5ef;
-  --cream-deep: #f1ebe1;
+  --surface: #f4f7fb;
   --ink: #243040;
 }
 
@@ -50,8 +49,14 @@ select {
 
 html,
 body {
-  background-color: var(--cream);
+  background-color: var(--surface);
   color: var(--ink);
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
 }
 
 .hero-slideshow {
@@ -73,10 +78,10 @@ body {
 }
 
 .hero-dots {
-  bottom: 4.75rem;
+  bottom: 1.5rem;
   padding: 0.4rem 0.7rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.9);
   box-shadow: 0 1px 4px rgba(20, 62, 104, 0.16);
 }
 
@@ -96,14 +101,66 @@ body {
   transform: scale(1.15);
 }
 
+.hero-panel {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(16, 47, 80, 0.12);
+}
+
+.page-banner {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+}
+
+.page-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-card {
+  position: relative;
+  display: block;
+  min-height: 340px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.section-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.section-card:hover img {
+  transform: scale(1.05);
+}
+
+.section-card-label {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 1.25rem 1.35rem 1.4rem;
+  background: rgba(16, 47, 80, 0.92);
+}
+
 /* Fallbacks so fetched header/footer and JS-rendered cards keep the palette
    even if Tailwind CDN has not generated a custom utility yet. */
-.bg-cream-50 { background-color: #f8f5ef; }
-.bg-cream-100 { background-color: #f1ebe1; }
+.bg-cream-50 { background-color: #f4f7fb; }
+.bg-cream-100 { background-color: #e8eef5; }
 .bg-brand-50 { background-color: #eef4fb; }
 .bg-brand-100 { background-color: #d9e6f5; }
 .bg-brand-600 { background-color: #1e5a96; }
 .bg-brand-700 { background-color: #184a7c; }
+.bg-brand-800 { background-color: #143e68; }
+.bg-brand-900 { background-color: #102f50; }
 .bg-accent-50 { background-color: #eef8f1; }
 .bg-accent-600 { background-color: #2d7a4d; }
 .bg-accent-700 { background-color: #21633e; }
@@ -112,11 +169,12 @@ body {
 .text-brand-700 { color: #184a7c; }
 .text-brand-800 { color: #143e68; }
 .text-brand-900 { color: #102f50; }
+.text-accent-500 { color: #3c9a61; }
 .text-accent-600 { color: #2d7a4d; }
 .text-accent-700 { color: #21633e; }
 .text-ink { color: #243040; }
 .text-ink-muted { color: #5e6874; }
-.border-cream-200 { border-color: #e6ddd0; }
+.border-cream-200 { border-color: #d5dee8; }
 .border-brand-200 { border-color: #b7d0ea; }
 .border-brand-300 { border-color: #8bb3db; }
 .border-brand-600 { border-color: #1e5a96; }
@@ -125,7 +183,7 @@ body {
 .hover\:bg-brand-700:hover { background-color: #184a7c; }
 .hover\:bg-brand-800:hover { background-color: #143e68; }
 .hover\:bg-accent-800:hover { background-color: #184c2f; }
-.hover\:bg-cream-100:hover { background-color: #f1ebe1; }
+.hover\:bg-cream-100:hover { background-color: #e8eef5; }
 .hover\:text-brand-700:hover { color: #184a7c; }
 .hover\:border-brand-300:hover { border-color: #8bb3db; }
-.hover\:border-cream-200:hover { border-color: #e6ddd0; }
+.hover\:border-cream-200:hover { border-color: #d5dee8; }

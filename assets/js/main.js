@@ -1,5 +1,4 @@
 function initHeader() {
-  // Burger menu
   const burger = document.getElementById("burger");
   const mobileMenu = document.getElementById("mobile-menu");
 
@@ -9,18 +8,44 @@ function initHeader() {
     });
   }
 
-  // Active menu link
-  const currentPath = window.location.pathname.replace(/\/$/, "");
+  const currentPath = window.location.pathname.replace(/\/$/, "") || "/";
 
   document.querySelectorAll("a[data-nav]").forEach((link) => {
-    const linkPath = link.getAttribute("href").replace(/\/$/, "");
+    const linkPath = link.getAttribute("href").replace(/\/$/, "") || "/";
+    const isHome = currentPath === "/" || currentPath === "/index.html";
+    const linkIsHome = linkPath === "/" || linkPath === "/index.html";
+    const productsActive =
+      (currentPath === "/products" || currentPath.startsWith("/product/")) &&
+      (linkPath === "/products" || linkPath === "/products/index.html");
 
-    if (linkPath === currentPath) {
+    if ((isHome && linkIsHome) || productsActive || linkPath === currentPath) {
       link.classList.add("border-b-2", "border-accent-600", "text-brand-800");
     } else {
       link.classList.add("hover:text-brand-700");
     }
   });
+}
+
+function loadLayout() {
+  const header = document.getElementById("header");
+  const footer = document.getElementById("footer");
+
+  if (header) {
+    fetch("/components/header.html")
+      .then((res) => res.text())
+      .then((html) => {
+        header.innerHTML = html;
+        initHeader();
+      });
+  }
+
+  if (footer) {
+    fetch("/components/footer.html")
+      .then((res) => res.text())
+      .then((html) => {
+        footer.innerHTML = html;
+      });
+  }
 }
 
 function initSlideshow() {

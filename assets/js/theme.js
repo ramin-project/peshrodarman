@@ -24,9 +24,9 @@ tailwind.config = {
           800: "#184c2f",
         },
         cream: {
-          50: "#f8f5ef",
-          100: "#f1ebe1",
-          200: "#e6ddd0",
+          50: "#f4f7fb",
+          100: "#e8eef5",
+          200: "#d5dee8",
         },
         ink: {
           DEFAULT: "#243040",
