@@ -79,9 +79,6 @@ function initSlideshow() {
     });
   });
 
-  root.addEventListener("mouseenter", stop);
-  root.addEventListener("mouseleave", start);
-
   show(0);
   start();
 }
