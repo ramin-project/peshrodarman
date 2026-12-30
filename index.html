@@ -225,7 +225,7 @@
       featuredProducts.forEach((product) => {
         container.innerHTML += `
       <a
-        href="/products/product.html?slug=${product.slug}"
+        href="${productHref(product.slug)}"
         class="bg-white rounded-2xl border overflow-hidden hover:shadow transition"
       >
         <img

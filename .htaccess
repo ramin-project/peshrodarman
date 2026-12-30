@@ -1,1 +1,10 @@
 ErrorDocument 404 /pages/404.html
+
+RewriteEngine On
+
+# Old public product URLs -> /product/<slug>
+RewriteCond %{QUERY_STRING} (?:^|&)slug=([A-Za-z0-9-]+)(?:&|$)
+RewriteRule ^products/product\.html$ /product/%1? [R=301,L,NE]
+
+# Pretty product pages
+RewriteRule ^product/([A-Za-z0-9-]+)/?$ /products/product.html [L]

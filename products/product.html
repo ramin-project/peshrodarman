@@ -9,18 +9,18 @@
       rel="icon"
       type="image/png"
       sizes="32x32"
-      href="../assets/images/favicon.png"
+      href="/assets/images/favicon.png"
     />
     <link
       rel="icon"
       type="image/png"
       sizes="16x16"
-      href="../assets/images/favicon.png"
+      href="/assets/images/favicon.png"
     />
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href="../assets/images/favicon.png"
+      href="/assets/images/favicon.png"
     />
     <title>صفحه محصول</title>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -55,7 +55,7 @@
 
     <script src="/assets/js/products.js"></script>
     <script>
-      const slug = new URLSearchParams(location.search).get("slug");
+      const slug = getProductSlug();
       const product = products.find((p) => p.slug === slug);
       const el = document.getElementById("product");
 
