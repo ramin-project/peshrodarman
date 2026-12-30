@@ -25,6 +25,7 @@
     <title>پیشرودرمان | صفحه اصلی</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/assets/js/theme.js"></script>
     <link rel="stylesheet" href="/assets/css/style.css" />
     <link
       rel="stylesheet"
@@ -32,51 +33,122 @@
     />
   </head>
 
-  <body class="bg-gray-50 text-gray-800">
+  <body class="bg-cream-50 text-ink">
     <div id="header"></div>
 
-    <!-- HERO -->
-    <section class="relative w-full h-[520px] md:h-[600px] overflow-hidden">
-      <!-- Background Image -->
-      <img
-        src="/assets/images/banners/homepage.jpg"
-        alt="Pishro Darman"
-        class="absolute inset-0 w-full h-full object-cover"
-      />
+    <!-- HERO SLIDESHOW -->
+    <section
+      id="hero-slideshow"
+      class="hero-slideshow relative w-full h-[520px] md:h-[600px] overflow-hidden"
+    >
+      <div class="hero-slide is-active">
+        <img
+          src="/assets/images/banners/homepage.jpg"
+          alt="Pishro Darman"
+          class="absolute inset-0 w-full h-full object-cover"
+        />
 
-      <!-- Content -->
-      <div
-        class="relative z-10 max-w-7xl mx-auto h-full px-6 flex items-center justify-end"
-      >
-        <div class="max-w-xl w-[470px]">
-          <h1
-            class="text-4xl mb-3 md:text-5xl font-bold text-teal-800 leading-tight"
-          >
-            همراهی مطمئن برای صنعت دامپزشکی
-          </h1>
-
-          <p class="text-gray-700 mb-3 leading-relaxed">
-            پیشرودرمان مبنا با تمرکز بر تأمین واکسن‌ها و محصولات دامپزشکی با
-            کیفیت، همکاری با تولیدکنندگان معتبر بین‌المللی و ارائه خدمات علمی و
-            مشاوره تخصصی، در مسیر ارتقای سلامت دام و طیور کشور گام برمی‌دارد.
-          </p>
-
-          <div class="flex gap-3 flex-wrap">
-            <a
-              href="/products/index.html"
-              class="bg-teal-600 text-white px-6 py-3 rounded-xl hover:bg-teal-700 transition"
+        <div
+          class="relative z-10 max-w-7xl mx-auto h-full px-6 flex items-center justify-end"
+        >
+          <div class="max-w-xl w-[470px]">
+            <h1
+              class="text-4xl mb-3 md:text-5xl font-bold text-brand-800 leading-tight"
             >
-              مشاهده محصولات
-            </a>
+              همراهی مطمئن برای صنعت دامپزشکی
+            </h1>
 
-            <a
-              href="/about.html"
-              class="border border-teal-600 text-teal-700 px-6 py-3 rounded-xl hover:bg-teal-50 transition"
-            >
-              درباره ما
-            </a>
+            <p class="text-ink mb-3 leading-relaxed">
+              پیشرودرمان مبنا با تمرکز بر تأمین واکسن‌ها و محصولات دامپزشکی با
+              کیفیت، همکاری با تولیدکنندگان معتبر بین‌المللی و ارائه خدمات علمی و
+              مشاوره تخصصی، در مسیر ارتقای سلامت دام و طیور کشور گام برمی‌دارد.
+            </p>
+
+            <div class="flex gap-3 flex-wrap">
+              <a
+                href="/products/index.html"
+                class="bg-honey-700 text-white px-6 py-3 rounded-xl hover:bg-honey-800 transition"
+              >
+                مشاهده محصولات
+              </a>
+
+              <a
+                href="/about.html"
+                class="border border-brand-600 text-brand-700 px-6 py-3 rounded-xl hover:bg-brand-50 transition"
+              >
+                درباره ما
+              </a>
+            </div>
           </div>
         </div>
+      </div>
+
+      <div class="hero-slide">
+        <img
+          src="/assets/images/banners/komipharm.jpg"
+          alt="Komipharm"
+          class="absolute inset-0 w-full h-full object-cover"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-cream-50/95 via-cream-50/80 to-brand-900/20"
+        ></div>
+
+        <div
+          class="relative z-10 max-w-7xl mx-auto h-full px-6 flex items-center justify-end"
+        >
+          <div class="max-w-xl w-[470px]">
+            <p class="text-honey-700 font-semibold mb-2">شریک بین‌المللی</p>
+            <h2
+              class="text-4xl mb-3 md:text-5xl font-bold text-brand-800 leading-tight"
+            >
+              واکسن‌های Komipharm برای بازار ایران
+            </h2>
+
+            <p class="text-ink mb-3 leading-relaxed">
+              پیشرودرمان محصولات Komipharm کره جنوبی را با تمرکز بر پیشگیری از
+              بیماری‌های طیور و دام، مطابق استانداردهای بین‌المللی، برای صنعت
+              دامپزشکی کشور عرضه می‌کند.
+            </p>
+
+            <div class="flex gap-3 flex-wrap">
+              <a
+                href="/pages/komipharm.html"
+                class="bg-honey-700 text-white px-6 py-3 rounded-xl hover:bg-honey-800 transition"
+              >
+                درباره Komipharm
+              </a>
+
+              <a
+                href="/products/index.html"
+                class="border border-brand-600 text-brand-700 px-6 py-3 rounded-xl hover:bg-brand-50 transition"
+              >
+                مشاهده محصولات
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        data-slide-prev
+        class="absolute z-20 top-1/2 right-4 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-brand-800 shadow hover:bg-white"
+        aria-label="اسلاید قبلی"
+      >
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <button
+        type="button"
+        data-slide-next
+        class="absolute z-20 top-1/2 left-4 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-brand-800 shadow hover:bg-white"
+        aria-label="اسلاید بعدی"
+      >
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="absolute z-20 bottom-6 left-1/2 -translate-x-1/2 flex gap-2">
+        <button type="button" class="hero-dot is-active" aria-label="اسلاید ۱"></button>
+        <button type="button" class="hero-dot" aria-label="اسلاید ۲"></button>
       </div>
     </section>
 
@@ -84,33 +156,33 @@
     <section class="max-w-7xl mx-auto px-6 -mt-10 relative z-10">
       <div class="grid md:grid-cols-4 gap-6">
         <div class="bg-white rounded-2xl p-6 text-center shadow-sm space-y-3">
-          <i class="fa-solid fa-vial-virus text-teal-600 text-2xl"></i>
+          <i class="fa-solid fa-vial-virus text-honey-700 text-2xl"></i>
           <p class="font-semibold">محصولات دامپزشکی</p>
-          <p class="text-sm text-gray-500">
+          <p class="text-sm text-ink-muted">
             واکسن، دارو و فرآورده‌های تخصصی دام و طیور
           </p>
         </div>
 
         <div class="bg-white rounded-2xl p-6 text-center shadow-sm space-y-3">
-          <i class="fa-solid fa-globe text-teal-600 text-2xl"></i>
+          <i class="fa-solid fa-globe text-honey-700 text-2xl"></i>
           <p class="font-semibold">همکاری بین‌المللی</p>
-          <p class="text-sm text-gray-500">
+          <p class="text-sm text-ink-muted">
             همکاری با تولیدکنندگان معتبر جهانی
           </p>
         </div>
 
         <div class="bg-white rounded-2xl p-6 text-center shadow-sm space-y-3">
-          <i class="fa-solid fa-flask-vial text-teal-600 text-2xl"></i>
+          <i class="fa-solid fa-flask-vial text-honey-700 text-2xl"></i>
           <p class="font-semibold">راهکارهای علمی</p>
-          <p class="text-sm text-gray-500">
+          <p class="text-sm text-ink-muted">
             ارائه محصولات مبتنی بر دانش روز دامپزشکی
           </p>
         </div>
 
         <div class="bg-white rounded-2xl p-6 text-center shadow-sm space-y-3">
-          <i class="fa-solid fa-handshake text-teal-600 text-2xl"></i>
+          <i class="fa-solid fa-handshake text-honey-700 text-2xl"></i>
           <p class="font-semibold">همراهی با مشتریان</p>
-          <p class="text-sm text-gray-500">ارائه خدمات فنی و پشتیبانی مستمر</p>
+          <p class="text-sm text-ink-muted">ارائه خدمات فنی و پشتیبانی مستمر</p>
         </div>
       </div>
     </section>
@@ -120,9 +192,9 @@
       class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12 items-center"
     >
       <div class="space-y-4">
-        <h2 class="text-2xl font-bold text-teal-800">درباره پیشرودرمان</h2>
+        <h2 class="text-2xl font-bold text-brand-800">درباره پیشرودرمان</h2>
 
-        <p class="text-gray-700 leading-relaxed">
+        <p class="text-ink leading-relaxed">
           شرکت پیشرودرمان مبنا با هدف ارتقای سلامت دام و طیور، تأمین واکسن‌ها،
           داروها و فرآورده‌های دامپزشکی باکیفیت را در کنار ارائه خدمات علمی،
           مشاوره تخصصی و انتقال دانش فنی دنبال می‌کند. این مجموعه با همکاری
@@ -132,14 +204,14 @@
 
         <a
           href="/about.html"
-          class="inline-flex items-center gap-2 text-teal-700 font-medium hover:underline"
+          class="inline-flex items-center gap-2 text-brand-700 font-medium hover:underline"
         >
           بیشتر بدانید
           <i class="fa-solid fa-arrow-left-long text-sm"></i>
         </a>
       </div>
 
-      <div class="bg-teal-700 rounded-3xl p-8 text-white shadow-lg">
+      <div class="bg-brand-700 rounded-3xl p-8 text-white shadow-lg">
         <h3 class="text-xl font-semibold mb-4">KOMIPHARM</h3>
 
         <p class="text-sm leading-relaxed opacity-90">
@@ -151,7 +223,7 @@
 
         <a
           href="/pages/komipharm.html"
-          class="inline-block mt-6 bg-white text-teal-700 px-5 py-2 rounded-xl text-sm hover:bg-gray-100"
+          class="inline-block mt-6 bg-white text-brand-700 px-5 py-2 rounded-xl text-sm hover:bg-cream-100"
         >
           درباره Komipharm
           <i class="fa-solid fa-arrow-left-long text-sm mx-2"></i>
@@ -161,14 +233,14 @@
 
     <!-- PRODUCTS -->
     <section class="max-w-7xl mx-auto px-6 py-16">
-      <h2 class="text-2xl font-bold text-teal-800 mb-8">محصولات منتخب</h2>
+      <h2 class="text-2xl font-bold text-brand-800 mb-8">محصولات منتخب</h2>
 
       <div id="featured-products" class="grid md:grid-cols-4 gap-6"></div>
 
       <div class="text-center mt-10">
         <a
           href="/products"
-          class="inline-block border border-teal-600 text-teal-700 px-8 py-3 rounded-xl hover:bg-teal-50"
+          class="inline-block border border-brand-600 text-brand-700 px-8 py-3 rounded-xl hover:bg-brand-50"
         >
           مشاهده همه محصولات
         </a>
@@ -176,7 +248,7 @@
     </section>
 
     <!-- CTA -->
-    <section class="bg-teal-700 py-14">
+    <section class="bg-brand-700 py-14">
       <div
         class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-white"
       >
@@ -185,7 +257,7 @@
         </p>
         <a
           href="/contact.html"
-          class="bg-white text-teal-700 px-6 py-3 rounded-xl hover:bg-gray-100"
+          class="bg-honey-700 text-white px-6 py-3 rounded-xl hover:bg-honey-800"
         >
           تماس با ما
         </a>
@@ -205,6 +277,7 @@
       fetch("/components/footer.html")
         .then((r) => r.text())
         .then((t) => (footer.innerHTML = t));
+      initSlideshow();
     </script>
 
     <script src="/assets/js/products.js"></script>
@@ -226,12 +299,12 @@
         container.innerHTML += `
       <a
         href="${productHref(product.slug)}"
-        class="bg-white rounded-2xl border overflow-hidden hover:shadow transition"
+        class="bg-white rounded-2xl border border-cream-200 overflow-hidden hover:shadow transition"
       >
         <img
           src="${product.image}"
           alt="${product.name}"
-          class="h-44 w-full object-contain bg-gray-50"
+          class="h-44 w-full object-contain bg-cream-50"
         />
 
         <div class="p-4 space-y-1 text-right">
@@ -239,7 +312,7 @@
             ${product.name}
           </p>
 
-          <p class="text-sm text-gray-500">
+          <p class="text-sm text-ink-muted">
             ${product.fa_name}
           </p>
         </div>

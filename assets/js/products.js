@@ -13,7 +13,7 @@ const products = [
     country: "کره جنوبی",
 
     description: `
-        <div class="space-y-6 text-gray-700 leading-relaxed text-sm">
+        <div class="space-y-6 text-ink leading-relaxed text-sm">
 
           <p class="font-medium">
             PRO-VAC DHPPL
@@ -21,18 +21,18 @@ const products = [
             واکسن زنده لیوفیلیزه سگ به همراه رقیق‌کننده مایع لپتوسپیرا، محصول Komipharm کره جنوبی.
           </p>
 
-          <h3 class="font-bold text-teal-800">کاربرد</h3>
+          <h3 class="font-bold text-brand-800">کاربرد</h3>
           <p>
             واکسن زنده‌ای علیه دیستمپر، هپاتیت عفونی، پاراآنفلوآنزا و پاروویروس سگ
             (Kennel Cough) و لپتوسپیروز است.
           </p>
 
-          <h3 class="font-bold text-teal-800">شکل و نوع واکسن</h3>
+          <h3 class="font-bold text-brand-800">شکل و نوع واکسن</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>واکسن تزریقی زنده تخفیف حدت یافته، به صورت لیوفیلیزه همراه با حلال حاوی لپتوسپیرا</li>
           </ul>
 
-          <h3 class="font-bold text-teal-800">ترکیب واکسن</h3>
+          <h3 class="font-bold text-brand-800">ترکیب واکسن</h3>
           <p>Live vaccine in freeze-dried (or lyophilized) form (DHPPL vaccine)</p>
           <ul class="list-disc pr-5 space-y-1">
             <li>Attenuated canine distemper virus</li>
@@ -46,8 +46,8 @@ const products = [
             <li>Leptospira icterohaemorrhagiae culture broth</li>
           </ul>
 
-          <div class="bg-teal-100 border border-teal-200 rounded-2xl p-6 mb-8">
-            <h3 class="font-bold text-teal-800">دستور مصرف</h3>
+          <div class="bg-brand-100 border border-brand-200 rounded-2xl p-6 mb-8">
+            <h3 class="font-bold text-brand-800">دستور مصرف</h3>
             <ul class="list-disc pr-5 space-y-1">
               <li>تزریق واکسن PRO-VAC DHPPL از ۸ تا ۹ هفتگی و تکرار از ۱۲ تا ۱۴ هفتگی؛ سپس یادآور سالانه</li>
               <li>واکسن‌های لیوفیلیزه باید بلافاصله پس از رقیق شدن مصرف گردند</li>
@@ -57,12 +57,12 @@ const products = [
             </ul>
           </div>
 
-          <h3 class="font-bold text-teal-800">موارد منع مصرف</h3>
+          <h3 class="font-bold text-brand-800">موارد منع مصرف</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>در حیوانات آبستن و بیمار مصرف نگردد</li>
           </ul>
 
-          <h3 class="font-bold text-teal-800">شرایط و مدت نگهداری</h3>
+          <h3 class="font-bold text-brand-800">شرایط و مدت نگهداری</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>در محیط خشک و خنک در درجه حرارت ۲ تا ۸ درجه سانتی‌گراد نگهداری شود</li>
             <li>عمر قفسه: ۲۴ ماه پس از تولید</li>
@@ -86,7 +86,7 @@ const products = [
     country: "کره جنوبی",
 
     description: `
-        <div class="space-y-6 text-gray-700 leading-relaxed text-sm">
+        <div class="space-y-6 text-ink leading-relaxed text-sm">
 
           <p class="font-medium">
             PRO-VAC BBNE (Q)
@@ -109,13 +109,13 @@ const products = [
             متقاطع (Cross Protection) کمک می‌کند.
           </p>
 
-          <h3 class="font-bold text-teal-800">مورد مصرف</h3>
+          <h3 class="font-bold text-brand-800">مورد مصرف</h3>
           <p>
             واکسیناسیون طیور (مادر و تخمگذار) بر علیه بیماری ناشی از ویروس برونشیت عفونی
             (سروتیپ QX و سروتیپ ماساچوست)، ویروس بیماری نیوکاسل سویه Ulster2C و ویروس بیماری سندرم افت تولید تخم مرغ.
           </p>
 
-          <h3 class="font-bold text-teal-800">ترکیب هر دوز شامل</h3>
+          <h3 class="font-bold text-brand-800">ترکیب هر دوز شامل</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>Infectious Bronchitis Virus (IBV: KM-QXE10 strain), before inactivation ≥ 10<sup>7.0</sup> EID50</li>
             <li>Infectious Bronchitis Virus (IBV: M41 strain), before inactivation ≥ 10<sup>6.5</sup> EID50</li>
@@ -123,8 +123,8 @@ const products = [
             <li>Egg Drop Syndrome Virus (EDSV: K-11 strain), before inactivation ≥ 10<sup>8.0</sup> EID50</li>
           </ul>
 
-          <div class="bg-teal-100 border border-teal-200 rounded-2xl p-6 mb-8">
-            <h3 class="font-bold text-teal-800">نحوه مصرف</h3>
+          <div class="bg-brand-100 border border-brand-200 rounded-2xl p-6 mb-8">
+            <h3 class="font-bold text-brand-800">نحوه مصرف</h3>
             <ul class="list-disc pr-5 space-y-1">
               <li>۰٫۵ میلی‌لیتر از طریق داخل عضلانی تزریق می‌گردد</li>
               <li>تزریق واکسن تا ۴ هفته قبل از شروع تخمگذاری صورت گیرد</li>
@@ -132,13 +132,13 @@ const products = [
             </ul>
           </div>
 
-          <h3 class="font-bold text-teal-800">بسته‌بندی</h3>
+          <h3 class="font-bold text-brand-800">بسته‌بندی</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>در ویال‌های ۵۰۰ میلی‌لیتری</li>
             <li>شامل ۱۰۰۰ دز واکسن</li>
           </ul>
 
-          <h3 class="font-bold text-teal-800">نکات مهم</h3>
+          <h3 class="font-bold text-brand-800">نکات مهم</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>حاوی ماده ادجوانت MARCOL 52 است که ایمنی غیر اختصاصی را تحریک می‌کند و هیچ واکنش موضعی در محل تزریق ایجاد نمی‌کند</li>
             <li>هرگونه برنامه واکسیناسیون طبق نظر دامپزشک منطقه و بر اساس شرایط گله و منطقه طراحی گردد</li>
@@ -167,7 +167,7 @@ const products = [
     country: "کره جنوبی",
 
     description: `
-      <div class="space-y-6 text-gray-700 leading-relaxed text-sm">
+      <div class="space-y-6 text-ink leading-relaxed text-sm">
 
         <p class="font-medium">
           PRO-VAC BBN (Q)
@@ -189,21 +189,21 @@ const products = [
           متقاطع (Cross Protection) کمک می‌کند.
         </p>
 
-        <h3 class="font-bold text-teal-800">مورد مصرف</h3>
+        <h3 class="font-bold text-brand-800">مورد مصرف</h3>
         <p>
           واکسیناسیون طیور (مادر و تخمگذار) بر علیه بیماری ناشی از ویروس برونشیت عفونی
           (سروتیپ QX و سروتیپ ماساچوست) و ویروس بیماری نیوکاسل سویه Ulster2C.
         </p>
 
-        <h3 class="font-bold text-teal-800">ترکیب هر دوز شامل</h3>
+        <h3 class="font-bold text-brand-800">ترکیب هر دوز شامل</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>Infectious Bronchitis Virus (IBV: KM-QXE10 strain), before inactivation ≥ 10<sup>7.0</sup> EID50</li>
           <li>Infectious Bronchitis Virus (IBV: M41 strain), before inactivation ≥ 10<sup>6.5</sup> EID50</li>
           <li>Newcastle Disease Virus (NDV: Ulster 2C strain), before inactivation ≥ 10<sup>8.5</sup> EID50</li>
         </ul>
 
-        <div class="bg-teal-100 border border-teal-200 rounded-2xl p-6 mb-8">
-          <h3 class="font-bold text-teal-800">نحوه مصرف</h3>
+        <div class="bg-brand-100 border border-brand-200 rounded-2xl p-6 mb-8">
+          <h3 class="font-bold text-brand-800">نحوه مصرف</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>۰٫۵ میلی‌لیتر از طریق داخل عضلانی تزریق می‌گردد</li>
             <li>تزریق واکسن تا ۴ هفته قبل از شروع تخمگذاری صورت گیرد</li>
@@ -211,13 +211,13 @@ const products = [
           </ul>
         </div>
 
-        <h3 class="font-bold text-teal-800">بسته‌بندی</h3>
+        <h3 class="font-bold text-brand-800">بسته‌بندی</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>در ویال‌های ۵۰۰ میلی‌لیتری</li>
           <li>شامل ۱۰۰۰ دز واکسن</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">نکات مهم</h3>
+        <h3 class="font-bold text-brand-800">نکات مهم</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>حاوی ماده ادجوانت MARCOL 52 است که ایمنی غیر اختصاصی را تحریک می‌کند و هیچ واکنش موضعی در محل تزریق ایجاد نمی‌کند</li>
           <li>هرگونه برنامه واکسیناسیون طبق نظر دامپزشک منطقه و بر اساس شرایط گله و منطقه طراحی گردد</li>
@@ -246,18 +246,18 @@ const products = [
     country: "کره جنوبی",
 
     description: `
-    <div class="space-y-6 text-gray-700 leading-relaxed text-sm">
+    <div class="space-y-6 text-ink leading-relaxed text-sm">
 
       <p class="font-medium">
         PRO-VAC CORYZA-3
       </p>
 
-      <h3 class="font-bold text-teal-800">نوع واکسن:</h3>
+      <h3 class="font-bold text-brand-800">نوع واکسن:</h3>
       <ul class="list-disc pr-5 space-y-1">
         <li>واکسن کشته روغنی علیه کوریزای عفونی طیور (Infectious Coryza)</li>
       </ul>
 
-      <h3 class="font-bold text-teal-800">ترکیب واکسن</h3>
+      <h3 class="font-bold text-brand-800">ترکیب واکسن</h3>
       <p>
         هر دز واکسن حاوی باکتری اویباکتریوم پارآگالیناروم (هموفیلوس پارآگالیناروم) است:
       </p>
@@ -267,13 +267,13 @@ const products = [
         <li>Avibacterium paragallinarum serotype C (Modesto strain) — Inactivated bacterial antigen ≥ 1×10<sup>8</sup> CFU</li>
       </ul>
 
-      <h3 class="font-bold text-teal-800">موارد مصرف</h3>
+      <h3 class="font-bold text-brand-800">موارد مصرف</h3>
       <ul class="list-disc pr-5 space-y-1">
         <li>جهت پیشگیری از بیماری کوریزای عفونی در گله‌های تخمگذار و مادر</li>
       </ul>
 
-      <div class="bg-teal-100 border border-teal-200 rounded-2xl p-6 mb-8">
-        <h3 class="font-bold text-teal-800">مقدار و روش مصرف</h3>
+      <div class="bg-brand-100 border border-brand-200 rounded-2xl p-6 mb-8">
+        <h3 class="font-bold text-brand-800">مقدار و روش مصرف</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>۰٫۵ میلی‌لیتر برای هر پرنده؛ تزریق داخل عضلانی</li>
           <li>دمای واکسن در زمان تجویز همانند دمای اتاق بین ۱۵ تا ۲۰ درجه سانتی‌گراد باشد</li>
@@ -284,7 +284,7 @@ const products = [
         </ul>
       </div>
 
-      <h3 class="font-bold text-teal-800">بسته‌بندی</h3>
+      <h3 class="font-bold text-brand-800">بسته‌بندی</h3>
       <ul class="list-disc pr-5 space-y-1">
         <li>بطری‌های ۵۰۰ میلی‌لیتری</li>
         <li>حاوی ۱۰۰۰ دز</li>
@@ -308,7 +308,7 @@ const products = [
     country: "کره جنوبی",
 
     description: `
-      <div class="space-y-6 text-gray-700 leading-relaxed text-sm">
+      <div class="space-y-6 text-ink leading-relaxed text-sm">
 
         <p class="font-medium">
           PRO-VAC CHECK ND
@@ -316,23 +316,23 @@ const products = [
           واکسن زنده نیوکاسل سویه Ulster 2C
         </p>
 
-        <h3 class="font-bold text-teal-800">شکل دارویی</h3>
+        <h3 class="font-bold text-brand-800">شکل دارویی</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>زنده لیوفیلیزه</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">ترکیب</h3>
+        <h3 class="font-bold text-brand-800">ترکیب</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>Newcastle Disease Virus (NDV; Ulster 2C strain)</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">مورد مصرف</h3>
+        <h3 class="font-bold text-brand-800">مورد مصرف</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>برای ایمنی در برابر بیماری نیوکاسل در طیور</li>
         </ul>
 
-        <div class="bg-teal-100 border border-teal-200 rounded-2xl p-6 mb-8">
-          <h3 class="font-bold text-teal-800">نحوه مصرف</h3>
+        <div class="bg-brand-100 border border-brand-200 rounded-2xl p-6 mb-8">
+          <h3 class="font-bold text-brand-800">نحوه مصرف</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>قطره چشمی</li>
             <li>اسپری</li>
@@ -341,12 +341,12 @@ const products = [
           </ul>
         </div>
 
-        <h3 class="font-bold text-teal-800">بسته‌بندی</h3>
+        <h3 class="font-bold text-brand-800">بسته‌بندی</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>در ویال‌های ۱۰۰۰ و ۲۰۰۰ دزی</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">نکات مهم</h3>
+        <h3 class="font-bold text-brand-800">نکات مهم</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>هرگونه برنامه واکسیناسیون طبق نظر دامپزشک منطقه و بر اساس شرایط گله و منطقه طراحی گردد</li>
           <li>فقط پرندگان سالم واکسینه شوند</li>
@@ -370,7 +370,7 @@ const products = [
     country: "کره جنوبی",
 
     description: `
-      <div class="space-y-6 text-gray-700 leading-relaxed text-sm">
+      <div class="space-y-6 text-ink leading-relaxed text-sm">
 
         <p class="font-medium">
           PRO-VAC AINK
@@ -378,25 +378,25 @@ const products = [
           واکسن دوگانه کشته نیوکاسل سویه Ulster 2C و آنفلوانزا H9N2
         </p>
 
-        <h3 class="font-bold text-teal-800">شکل دارویی</h3>
+        <h3 class="font-bold text-brand-800">شکل دارویی</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>سوسپانسیون امولسیون شده (واکسن کشته)</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">ترکیب</h3>
+        <h3 class="font-bold text-brand-800">ترکیب</h3>
         <p>هر دوز شامل:</p>
         <ul class="list-disc pr-5 space-y-1">
           <li>Low Pathogenic Avian Influenza virus before inactivation ≥ 10<sup>8.5</sup> EID50 (H9N2), CE20 strain</li>
           <li>Newcastle Disease Virus before inactivation ≥ 10<sup>9.5</sup> EID50 (NDV; Ulster 2C strain)</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">مورد مصرف</h3>
+        <h3 class="font-bold text-brand-800">مورد مصرف</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>واکسیناسیون طیور بر علیه بیماری آنفلوانزای طیور H9N2 و ویروس بیماری نیوکاسل سویه Ulster 2C</li>
         </ul>
 
-        <div class="bg-teal-100 border border-teal-200 rounded-2xl p-6 mb-8">
-          <h3 class="font-bold text-teal-800">نحوه مصرف</h3>
+        <div class="bg-brand-100 border border-brand-200 rounded-2xl p-6 mb-8">
+          <h3 class="font-bold text-brand-800">نحوه مصرف</h3>
           <ul class="list-disc pr-5 space-y-1">
             <li>۰٫۵ میلی‌لیتر از طریق داخل عضلانی (عضله ران یا سینه) تزریق می‌گردد</li>
             <li>در گله تخمگذار، تزریق واکسن ۲ تا ۳ هفته قبل از شروع تخمگذاری صورت گیرد</li>
@@ -404,12 +404,12 @@ const products = [
           </ul>
         </div>
 
-        <h3 class="font-bold text-teal-800">بسته‌بندی</h3>
+        <h3 class="font-bold text-brand-800">بسته‌بندی</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>در ویال‌های ۵۰۰ میلی‌لیتری شامل ۱۰۰۰ دز واکسن</li>
         </ul>
 
-        <h3 class="font-bold text-teal-800">نکات مهم</h3>
+        <h3 class="font-bold text-brand-800">نکات مهم</h3>
         <ul class="list-disc pr-5 space-y-1">
           <li>برنامه واکسیناسیون باید با نظر دامپزشک مسئول و بر اساس شرایط اپیدمیولوژیک منطقه و وضعیت گله تنظیم شود</li>
           <li>پیش از مصرف واکسن را به دمای اتاق (۲۰ تا ۲۵ درجه سانتیگراد) برسانید</li>

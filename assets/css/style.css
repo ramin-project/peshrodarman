@@ -33,6 +33,80 @@
   font-style: normal;
 }
 
-html, body {
-  font-family: "IRANYekanX", sans-serif;
+:root {
+  --brand: #1e5a96;
+  --brand-dark: #143e68;
+  --honey: #8d5816;
+  --cream: #f8f5ef;
+  --cream-deep: #f1ebe1;
+  --ink: #243040;
 }
+
+html,
+body {
+  font-family: "IRANYekanX", sans-serif;
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+.hero-slideshow {
+  position: relative;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+}
+
+.hero-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 9999px;
+  background: rgba(20, 62, 104, 0.28);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero-dot.is-active {
+  background: #8d5816;
+  transform: scale(1.15);
+}
+
+/* Fallbacks so fetched header/footer and JS-rendered cards keep the palette
+   even if Tailwind CDN has not generated a custom utility yet. */
+.bg-cream-50 { background-color: #f8f5ef; }
+.bg-cream-100 { background-color: #f1ebe1; }
+.bg-brand-50 { background-color: #eef4fb; }
+.bg-brand-100 { background-color: #d9e6f5; }
+.bg-brand-600 { background-color: #1e5a96; }
+.bg-brand-700 { background-color: #184a7c; }
+.bg-honey-700 { background-color: #8d5816; }
+.bg-honey-800 { background-color: #704612; }
+.text-brand-600 { color: #1e5a96; }
+.text-brand-700 { color: #184a7c; }
+.text-brand-800 { color: #143e68; }
+.text-brand-900 { color: #102f50; }
+.text-honey-700 { color: #8d5816; }
+.text-ink { color: #243040; }
+.text-ink-muted { color: #5e6874; }
+.border-cream-200 { border-color: #e6ddd0; }
+.border-brand-200 { border-color: #b7d0ea; }
+.border-brand-300 { border-color: #8bb3db; }
+.border-brand-600 { border-color: #1e5a96; }
+.border-honey-700 { border-color: #8d5816; }
+.hover\:bg-brand-50:hover { background-color: #eef4fb; }
+.hover\:bg-brand-700:hover { background-color: #184a7c; }
+.hover\:bg-brand-800:hover { background-color: #143e68; }
+.hover\:bg-honey-800:hover { background-color: #704612; }
+.hover\:bg-cream-100:hover { background-color: #f1ebe1; }
+.hover\:text-brand-700:hover { color: #184a7c; }
+.hover\:border-brand-300:hover { border-color: #8bb3db; }
+.hover\:border-cream-200:hover { border-color: #e6ddd0; }
