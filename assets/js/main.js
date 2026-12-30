@@ -16,7 +16,7 @@ function initHeader() {
     const linkPath = link.getAttribute("href").replace(/\/$/, "");
 
     if (linkPath === currentPath) {
-      link.classList.add("border-b-2", "border-honey-700", "text-brand-800");
+      link.classList.add("border-b-2", "border-accent-600", "text-brand-800");
     } else {
       link.classList.add("hover:text-brand-700");
     }

@@ -1,6 +1,9 @@
 tailwind.config = {
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["Vazir", "sans-serif"],
+      },
       colors: {
         brand: {
           50: "#eef4fb",
@@ -12,13 +15,13 @@ tailwind.config = {
           800: "#143e68",
           900: "#102f50",
         },
-        honey: {
-          50: "#fbf4e8",
-          100: "#f6e6cc",
-          500: "#c9842a",
-          600: "#a86b1c",
-          700: "#8d5816",
-          800: "#704612",
+        accent: {
+          50: "#fff1f3",
+          100: "#fde4e8",
+          500: "#e36b7a",
+          600: "#d45364",
+          700: "#b83d50",
+          800: "#963244",
         },
         cream: {
           50: "#f8f5ef",

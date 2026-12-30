@@ -24,11 +24,12 @@
     <section class="max-w-7xl mx-auto px-4 py-16">
       <!-- Page Title -->
       <div class="mb-12">
-        <h1 class="text-3xl font-bold text-brand-800 mb-2">
+        <h1 class="text-3xl font-bold text-brand-800 mb-2 inline-flex items-center gap-2">
+          <i class="fa-solid fa-box-open text-accent-600"></i>
           محصولات
         </h1>
         <p class="text-ink-muted text-sm">
-          معرفی محصولات دامپزشکی پیشرودرمان
+          شش محصول دامپزشکی پیشرودرمان از برند Komipharm
         </p>
       </div>
 
@@ -73,7 +74,8 @@
 
         <!-- Content -->
         <div class="p-5">
-          <h2 class="text-lg font-bold text-brand-800 mb-1">
+          <h2 class="text-lg font-bold text-brand-800 mb-1 inline-flex items-center gap-2">
+            <i class="fa-solid fa-syringe text-accent-600"></i>
             ${p.name}
           </h2>
 
@@ -85,8 +87,15 @@
             ${p.short_description}
           </p>
 
-          <div class="text-xs text-ink-muted">
-            ${p.manufacturer} – ${p.country}
+          <div class="text-xs text-ink-muted flex items-center justify-between gap-3">
+            <span class="inline-flex items-center gap-1">
+              <i class="fa-solid fa-industry text-accent-600"></i>
+              ${p.manufacturer} – ${p.country}
+            </span>
+            <span class="inline-flex items-center gap-1 text-brand-700">
+              جزئیات
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </span>
           </div>
         </div>
 
